@@ -1,0 +1,390 @@
+Determining if the function kstat_lookup exists in the kstat failed with the following output:
+Change Dir: /home/ubuntu/Ted-original/libhotstuff/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_dffe6/fast && /usr/bin/make -f CMakeFiles/cmTC_dffe6.dir/build.make CMakeFiles/cmTC_dffe6.dir/build
+make[1]: Entering directory '/home/ubuntu/Ted-original/libhotstuff/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_dffe6.dir/CheckFunctionExists.c.o
+/usr/bin/cc   -DCHECK_FUNCTION_EXISTS=kstat_lookup   -std=gnu11 -o CMakeFiles/cmTC_dffe6.dir/CheckFunctionExists.c.o   -c /usr/share/cmake-3.16/Modules/CheckFunctionExists.c
+Linking C executable cmTC_dffe6
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_dffe6.dir/link.txt --verbose=1
+/usr/bin/cc  -DCHECK_FUNCTION_EXISTS=kstat_lookup    CMakeFiles/cmTC_dffe6.dir/CheckFunctionExists.c.o  -o cmTC_dffe6   -L/home/ubuntu/Ted-original/libhotstuff/CMakeFiles/CMakeTmp/kstat.h  -Wl,-rpath,/home/ubuntu/Ted-original/libhotstuff/CMakeFiles/CMakeTmp/kstat.h -lkstat 
+/usr/bin/ld: cannot find -lkstat
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_dffe6.dir/build.make:87: cmTC_dffe6] Error 1
+make[1]: Leaving directory '/home/ubuntu/Ted-original/libhotstuff/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_dffe6/fast] Error 2
+
+
+
+Determining if the function kvm_open exists in the kvm failed with the following output:
+Change Dir: /home/ubuntu/Ted-original/libhotstuff/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_03725/fast && /usr/bin/make -f CMakeFiles/cmTC_03725.dir/build.make CMakeFiles/cmTC_03725.dir/build
+make[1]: Entering directory '/home/ubuntu/Ted-original/libhotstuff/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_03725.dir/CheckFunctionExists.c.o
+/usr/bin/cc   -DCHECK_FUNCTION_EXISTS=kvm_open   -std=gnu11 -o CMakeFiles/cmTC_03725.dir/CheckFunctionExists.c.o   -c /usr/share/cmake-3.16/Modules/CheckFunctionExists.c
+Linking C executable cmTC_03725
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_03725.dir/link.txt --verbose=1
+/usr/bin/cc  -DCHECK_FUNCTION_EXISTS=kvm_open    CMakeFiles/cmTC_03725.dir/CheckFunctionExists.c.o  -o cmTC_03725   -L/home/ubuntu/Ted-original/libhotstuff/CMakeFiles/CMakeTmp/kvm.h  -Wl,-rpath,/home/ubuntu/Ted-original/libhotstuff/CMakeFiles/CMakeTmp/kvm.h -lkvm 
+/usr/bin/ld: cannot find -lkvm
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_03725.dir/build.make:87: cmTC_03725] Error 1
+make[1]: Leaving directory '/home/ubuntu/Ted-original/libhotstuff/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_03725/fast] Error 2
+
+
+
+Determining if the function perfstat_cpu exists in the perfstat failed with the following output:
+Change Dir: /home/ubuntu/Ted-original/libhotstuff/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_807a5/fast && /usr/bin/make -f CMakeFiles/cmTC_807a5.dir/build.make CMakeFiles/cmTC_807a5.dir/build
+make[1]: Entering directory '/home/ubuntu/Ted-original/libhotstuff/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_807a5.dir/CheckFunctionExists.c.o
+/usr/bin/cc   -DCHECK_FUNCTION_EXISTS=perfstat_cpu   -std=gnu11 -o CMakeFiles/cmTC_807a5.dir/CheckFunctionExists.c.o   -c /usr/share/cmake-3.16/Modules/CheckFunctionExists.c
+Linking C executable cmTC_807a5
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_807a5.dir/link.txt --verbose=1
+/usr/bin/cc  -DCHECK_FUNCTION_EXISTS=perfstat_cpu    CMakeFiles/cmTC_807a5.dir/CheckFunctionExists.c.o  -o cmTC_807a5   -L/home/ubuntu/Ted-original/libhotstuff/CMakeFiles/CMakeTmp/libperfstat.h  -Wl,-rpath,/home/ubuntu/Ted-original/libhotstuff/CMakeFiles/CMakeTmp/libperfstat.h -lperfstat 
+/usr/bin/ld: cannot find -lperfstat
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_807a5.dir/build.make:87: cmTC_807a5] Error 1
+make[1]: Leaving directory '/home/ubuntu/Ted-original/libhotstuff/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_807a5/fast] Error 2
+
+
+
+Determining if the function sendfile exists in the sendfile failed with the following output:
+Change Dir: /home/ubuntu/Ted-original/libhotstuff/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_7632c/fast && /usr/bin/make -f CMakeFiles/cmTC_7632c.dir/build.make CMakeFiles/cmTC_7632c.dir/build
+make[1]: Entering directory '/home/ubuntu/Ted-original/libhotstuff/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_7632c.dir/CheckFunctionExists.c.o
+/usr/bin/cc   -DCHECK_FUNCTION_EXISTS=sendfile   -std=gnu11 -o CMakeFiles/cmTC_7632c.dir/CheckFunctionExists.c.o   -c /usr/share/cmake-3.16/Modules/CheckFunctionExists.c
+Linking C executable cmTC_7632c
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_7632c.dir/link.txt --verbose=1
+/usr/bin/cc  -DCHECK_FUNCTION_EXISTS=sendfile    CMakeFiles/cmTC_7632c.dir/CheckFunctionExists.c.o  -o cmTC_7632c  -lsendfile 
+/usr/bin/ld: cannot find -lsendfile
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_7632c.dir/build.make:87: cmTC_7632c] Error 1
+make[1]: Leaving directory '/home/ubuntu/Ted-original/libhotstuff/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_7632c/fast] Error 2
+
+
+
+Performing C SOURCE FILE Test CMAKE_HAVE_LIBC_PTHREAD failed with the following output:
+Change Dir: /home/ubuntu/Ted-original/libhotstuff/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_87f4f/fast && /usr/bin/make -f CMakeFiles/cmTC_87f4f.dir/build.make CMakeFiles/cmTC_87f4f.dir/build
+make[1]: Entering directory '/home/ubuntu/Ted-original/libhotstuff/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_87f4f.dir/src.c.o
+/usr/bin/cc   -DCMAKE_HAVE_LIBC_PTHREAD   -o CMakeFiles/cmTC_87f4f.dir/src.c.o   -c /home/ubuntu/Ted-original/libhotstuff/CMakeFiles/CMakeTmp/src.c
+Linking C executable cmTC_87f4f
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_87f4f.dir/link.txt --verbose=1
+/usr/bin/cc  -DCMAKE_HAVE_LIBC_PTHREAD    CMakeFiles/cmTC_87f4f.dir/src.c.o  -o cmTC_87f4f 
+/usr/bin/ld: CMakeFiles/cmTC_87f4f.dir/src.c.o: in function `main':
+src.c:(.text+0x46): undefined reference to `pthread_create'
+/usr/bin/ld: src.c:(.text+0x52): undefined reference to `pthread_detach'
+/usr/bin/ld: src.c:(.text+0x63): undefined reference to `pthread_join'
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_87f4f.dir/build.make:87: cmTC_87f4f] Error 1
+make[1]: Leaving directory '/home/ubuntu/Ted-original/libhotstuff/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_87f4f/fast] Error 2
+
+
+Source file was:
+#include <pthread.h>
+
+void* test_func(void* data)
+{
+  return data;
+}
+
+int main(void)
+{
+  pthread_t thread;
+  pthread_create(&thread, NULL, test_func, NULL);
+  pthread_detach(thread);
+  pthread_join(thread, NULL);
+  pthread_atfork(NULL, NULL, NULL);
+  pthread_exit(NULL);
+
+  return 0;
+}
+
+Determining if the function pthread_create exists in the pthreads failed with the following output:
+Change Dir: /home/ubuntu/Ted-original/libhotstuff/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_3851b/fast && /usr/bin/make -f CMakeFiles/cmTC_3851b.dir/build.make CMakeFiles/cmTC_3851b.dir/build
+make[1]: Entering directory '/home/ubuntu/Ted-original/libhotstuff/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_3851b.dir/CheckFunctionExists.c.o
+/usr/bin/cc   -DCHECK_FUNCTION_EXISTS=pthread_create   -o CMakeFiles/cmTC_3851b.dir/CheckFunctionExists.c.o   -c /usr/share/cmake-3.16/Modules/CheckFunctionExists.c
+Linking C executable cmTC_3851b
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_3851b.dir/link.txt --verbose=1
+/usr/bin/cc  -DCHECK_FUNCTION_EXISTS=pthread_create    CMakeFiles/cmTC_3851b.dir/CheckFunctionExists.c.o  -o cmTC_3851b  -lpthreads 
+/usr/bin/ld: cannot find -lpthreads
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_3851b.dir/build.make:87: cmTC_3851b] Error 1
+make[1]: Leaving directory '/home/ubuntu/Ted-original/libhotstuff/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_3851b/fast] Error 2
+
+
+
+Determining if the function kstat_lookup exists in the kstat failed with the following output:
+Change Dir: /home/lty/Fairness/Themis-code/Aequitas-hotstuff/libhotstuff/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_f1724/fast && /usr/bin/make -f CMakeFiles/cmTC_f1724.dir/build.make CMakeFiles/cmTC_f1724.dir/build
+make[1]: Entering directory '/home/lty/Fairness/Themis-code/Aequitas-hotstuff/libhotstuff/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_f1724.dir/CheckFunctionExists.c.o
+/usr/bin/cc   -DCHECK_FUNCTION_EXISTS=kstat_lookup   -std=gnu11 -o CMakeFiles/cmTC_f1724.dir/CheckFunctionExists.c.o   -c /usr/share/cmake-3.16/Modules/CheckFunctionExists.c
+Linking C executable cmTC_f1724
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_f1724.dir/link.txt --verbose=1
+/usr/bin/cc  -DCHECK_FUNCTION_EXISTS=kstat_lookup    CMakeFiles/cmTC_f1724.dir/CheckFunctionExists.c.o  -o cmTC_f1724   -L/home/lty/Fairness/Themis-code/Aequitas-hotstuff/libhotstuff/CMakeFiles/CMakeTmp/kstat.h  -Wl,-rpath,/home/lty/Fairness/Themis-code/Aequitas-hotstuff/libhotstuff/CMakeFiles/CMakeTmp/kstat.h -lkstat 
+/usr/bin/ld: cannot find -lkstat
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_f1724.dir/build.make:87: cmTC_f1724] Error 1
+make[1]: Leaving directory '/home/lty/Fairness/Themis-code/Aequitas-hotstuff/libhotstuff/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_f1724/fast] Error 2
+
+
+
+Determining if the function kvm_open exists in the kvm failed with the following output:
+Change Dir: /home/lty/Fairness/Themis-code/Aequitas-hotstuff/libhotstuff/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_27637/fast && /usr/bin/make -f CMakeFiles/cmTC_27637.dir/build.make CMakeFiles/cmTC_27637.dir/build
+make[1]: Entering directory '/home/lty/Fairness/Themis-code/Aequitas-hotstuff/libhotstuff/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_27637.dir/CheckFunctionExists.c.o
+/usr/bin/cc   -DCHECK_FUNCTION_EXISTS=kvm_open   -std=gnu11 -o CMakeFiles/cmTC_27637.dir/CheckFunctionExists.c.o   -c /usr/share/cmake-3.16/Modules/CheckFunctionExists.c
+Linking C executable cmTC_27637
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_27637.dir/link.txt --verbose=1
+/usr/bin/cc  -DCHECK_FUNCTION_EXISTS=kvm_open    CMakeFiles/cmTC_27637.dir/CheckFunctionExists.c.o  -o cmTC_27637   -L/home/lty/Fairness/Themis-code/Aequitas-hotstuff/libhotstuff/CMakeFiles/CMakeTmp/kvm.h  -Wl,-rpath,/home/lty/Fairness/Themis-code/Aequitas-hotstuff/libhotstuff/CMakeFiles/CMakeTmp/kvm.h -lkvm 
+/usr/bin/ld: cannot find -lkvm
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_27637.dir/build.make:87: cmTC_27637] Error 1
+make[1]: Leaving directory '/home/lty/Fairness/Themis-code/Aequitas-hotstuff/libhotstuff/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_27637/fast] Error 2
+
+
+
+Determining if the function perfstat_cpu exists in the perfstat failed with the following output:
+Change Dir: /home/lty/Fairness/Themis-code/Aequitas-hotstuff/libhotstuff/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_d97f6/fast && /usr/bin/make -f CMakeFiles/cmTC_d97f6.dir/build.make CMakeFiles/cmTC_d97f6.dir/build
+make[1]: Entering directory '/home/lty/Fairness/Themis-code/Aequitas-hotstuff/libhotstuff/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_d97f6.dir/CheckFunctionExists.c.o
+/usr/bin/cc   -DCHECK_FUNCTION_EXISTS=perfstat_cpu   -std=gnu11 -o CMakeFiles/cmTC_d97f6.dir/CheckFunctionExists.c.o   -c /usr/share/cmake-3.16/Modules/CheckFunctionExists.c
+Linking C executable cmTC_d97f6
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_d97f6.dir/link.txt --verbose=1
+/usr/bin/cc  -DCHECK_FUNCTION_EXISTS=perfstat_cpu    CMakeFiles/cmTC_d97f6.dir/CheckFunctionExists.c.o  -o cmTC_d97f6   -L/home/lty/Fairness/Themis-code/Aequitas-hotstuff/libhotstuff/CMakeFiles/CMakeTmp/libperfstat.h  -Wl,-rpath,/home/lty/Fairness/Themis-code/Aequitas-hotstuff/libhotstuff/CMakeFiles/CMakeTmp/libperfstat.h -lperfstat 
+/usr/bin/ld: cannot find -lperfstat
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_d97f6.dir/build.make:87: cmTC_d97f6] Error 1
+make[1]: Leaving directory '/home/lty/Fairness/Themis-code/Aequitas-hotstuff/libhotstuff/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_d97f6/fast] Error 2
+
+
+
+Determining if the function sendfile exists in the sendfile failed with the following output:
+Change Dir: /home/lty/Fairness/Themis-code/Aequitas-hotstuff/libhotstuff/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_80f24/fast && /usr/bin/make -f CMakeFiles/cmTC_80f24.dir/build.make CMakeFiles/cmTC_80f24.dir/build
+make[1]: Entering directory '/home/lty/Fairness/Themis-code/Aequitas-hotstuff/libhotstuff/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_80f24.dir/CheckFunctionExists.c.o
+/usr/bin/cc   -DCHECK_FUNCTION_EXISTS=sendfile   -std=gnu11 -o CMakeFiles/cmTC_80f24.dir/CheckFunctionExists.c.o   -c /usr/share/cmake-3.16/Modules/CheckFunctionExists.c
+Linking C executable cmTC_80f24
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_80f24.dir/link.txt --verbose=1
+/usr/bin/cc  -DCHECK_FUNCTION_EXISTS=sendfile    CMakeFiles/cmTC_80f24.dir/CheckFunctionExists.c.o  -o cmTC_80f24  -lsendfile 
+/usr/bin/ld: cannot find -lsendfile
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_80f24.dir/build.make:87: cmTC_80f24] Error 1
+make[1]: Leaving directory '/home/lty/Fairness/Themis-code/Aequitas-hotstuff/libhotstuff/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_80f24/fast] Error 2
+
+
+
+Performing C SOURCE FILE Test CMAKE_HAVE_LIBC_PTHREAD failed with the following output:
+Change Dir: /home/lty/Fairness/Themis-code/Aequitas-hotstuff/libhotstuff/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_3dd35/fast && /usr/bin/make -f CMakeFiles/cmTC_3dd35.dir/build.make CMakeFiles/cmTC_3dd35.dir/build
+make[1]: Entering directory '/home/lty/Fairness/Themis-code/Aequitas-hotstuff/libhotstuff/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_3dd35.dir/src.c.o
+/usr/bin/cc   -DCMAKE_HAVE_LIBC_PTHREAD   -o CMakeFiles/cmTC_3dd35.dir/src.c.o   -c /home/lty/Fairness/Themis-code/Aequitas-hotstuff/libhotstuff/CMakeFiles/CMakeTmp/src.c
+Linking C executable cmTC_3dd35
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_3dd35.dir/link.txt --verbose=1
+/usr/bin/cc  -DCMAKE_HAVE_LIBC_PTHREAD    CMakeFiles/cmTC_3dd35.dir/src.c.o  -o cmTC_3dd35 
+/usr/bin/ld: CMakeFiles/cmTC_3dd35.dir/src.c.o: in function `main':
+src.c:(.text+0x46): undefined reference to `pthread_create'
+/usr/bin/ld: src.c:(.text+0x52): undefined reference to `pthread_detach'
+/usr/bin/ld: src.c:(.text+0x63): undefined reference to `pthread_join'
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_3dd35.dir/build.make:87: cmTC_3dd35] Error 1
+make[1]: Leaving directory '/home/lty/Fairness/Themis-code/Aequitas-hotstuff/libhotstuff/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_3dd35/fast] Error 2
+
+
+Source file was:
+#include <pthread.h>
+
+void* test_func(void* data)
+{
+  return data;
+}
+
+int main(void)
+{
+  pthread_t thread;
+  pthread_create(&thread, NULL, test_func, NULL);
+  pthread_detach(thread);
+  pthread_join(thread, NULL);
+  pthread_atfork(NULL, NULL, NULL);
+  pthread_exit(NULL);
+
+  return 0;
+}
+
+Determining if the function pthread_create exists in the pthreads failed with the following output:
+Change Dir: /home/lty/Fairness/Themis-code/Aequitas-hotstuff/libhotstuff/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_31e83/fast && /usr/bin/make -f CMakeFiles/cmTC_31e83.dir/build.make CMakeFiles/cmTC_31e83.dir/build
+make[1]: Entering directory '/home/lty/Fairness/Themis-code/Aequitas-hotstuff/libhotstuff/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_31e83.dir/CheckFunctionExists.c.o
+/usr/bin/cc   -DCHECK_FUNCTION_EXISTS=pthread_create   -o CMakeFiles/cmTC_31e83.dir/CheckFunctionExists.c.o   -c /usr/share/cmake-3.16/Modules/CheckFunctionExists.c
+Linking C executable cmTC_31e83
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_31e83.dir/link.txt --verbose=1
+/usr/bin/cc  -DCHECK_FUNCTION_EXISTS=pthread_create    CMakeFiles/cmTC_31e83.dir/CheckFunctionExists.c.o  -o cmTC_31e83  -lpthreads 
+/usr/bin/ld: cannot find -lpthreads
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_31e83.dir/build.make:87: cmTC_31e83] Error 1
+make[1]: Leaving directory '/home/lty/Fairness/Themis-code/Aequitas-hotstuff/libhotstuff/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_31e83/fast] Error 2
+
+
+
+Determining if the function kstat_lookup exists in the kstat failed with the following output:
+Change Dir: /home/lty/Fairness/Themis-code/Themis-full/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_f4d47/fast && /usr/bin/make -f CMakeFiles/cmTC_f4d47.dir/build.make CMakeFiles/cmTC_f4d47.dir/build
+make[1]: Entering directory '/home/lty/Fairness/Themis-code/Themis-full/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_f4d47.dir/CheckFunctionExists.c.o
+/usr/bin/cc   -DCHECK_FUNCTION_EXISTS=kstat_lookup   -std=gnu11 -o CMakeFiles/cmTC_f4d47.dir/CheckFunctionExists.c.o   -c /usr/share/cmake-3.16/Modules/CheckFunctionExists.c
+Linking C executable cmTC_f4d47
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_f4d47.dir/link.txt --verbose=1
+/usr/bin/cc  -DCHECK_FUNCTION_EXISTS=kstat_lookup    CMakeFiles/cmTC_f4d47.dir/CheckFunctionExists.c.o  -o cmTC_f4d47   -L/home/lty/Fairness/Themis-code/Themis-full/CMakeFiles/CMakeTmp/kstat.h  -Wl,-rpath,/home/lty/Fairness/Themis-code/Themis-full/CMakeFiles/CMakeTmp/kstat.h -lkstat 
+/usr/bin/ld: cannot find -lkstat
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_f4d47.dir/build.make:87: cmTC_f4d47] Error 1
+make[1]: Leaving directory '/home/lty/Fairness/Themis-code/Themis-full/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_f4d47/fast] Error 2
+
+
+
+Determining if the function kvm_open exists in the kvm failed with the following output:
+Change Dir: /home/lty/Fairness/Themis-code/Themis-full/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_0221e/fast && /usr/bin/make -f CMakeFiles/cmTC_0221e.dir/build.make CMakeFiles/cmTC_0221e.dir/build
+make[1]: Entering directory '/home/lty/Fairness/Themis-code/Themis-full/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_0221e.dir/CheckFunctionExists.c.o
+/usr/bin/cc   -DCHECK_FUNCTION_EXISTS=kvm_open   -std=gnu11 -o CMakeFiles/cmTC_0221e.dir/CheckFunctionExists.c.o   -c /usr/share/cmake-3.16/Modules/CheckFunctionExists.c
+Linking C executable cmTC_0221e
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_0221e.dir/link.txt --verbose=1
+/usr/bin/cc  -DCHECK_FUNCTION_EXISTS=kvm_open    CMakeFiles/cmTC_0221e.dir/CheckFunctionExists.c.o  -o cmTC_0221e   -L/home/lty/Fairness/Themis-code/Themis-full/CMakeFiles/CMakeTmp/kvm.h  -Wl,-rpath,/home/lty/Fairness/Themis-code/Themis-full/CMakeFiles/CMakeTmp/kvm.h -lkvm 
+/usr/bin/ld: cannot find -lkvm
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_0221e.dir/build.make:87: cmTC_0221e] Error 1
+make[1]: Leaving directory '/home/lty/Fairness/Themis-code/Themis-full/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_0221e/fast] Error 2
+
+
+
+Determining if the function perfstat_cpu exists in the perfstat failed with the following output:
+Change Dir: /home/lty/Fairness/Themis-code/Themis-full/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_12042/fast && /usr/bin/make -f CMakeFiles/cmTC_12042.dir/build.make CMakeFiles/cmTC_12042.dir/build
+make[1]: Entering directory '/home/lty/Fairness/Themis-code/Themis-full/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_12042.dir/CheckFunctionExists.c.o
+/usr/bin/cc   -DCHECK_FUNCTION_EXISTS=perfstat_cpu   -std=gnu11 -o CMakeFiles/cmTC_12042.dir/CheckFunctionExists.c.o   -c /usr/share/cmake-3.16/Modules/CheckFunctionExists.c
+Linking C executable cmTC_12042
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_12042.dir/link.txt --verbose=1
+/usr/bin/cc  -DCHECK_FUNCTION_EXISTS=perfstat_cpu    CMakeFiles/cmTC_12042.dir/CheckFunctionExists.c.o  -o cmTC_12042   -L/home/lty/Fairness/Themis-code/Themis-full/CMakeFiles/CMakeTmp/libperfstat.h  -Wl,-rpath,/home/lty/Fairness/Themis-code/Themis-full/CMakeFiles/CMakeTmp/libperfstat.h -lperfstat 
+/usr/bin/ld: cannot find -lperfstat
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_12042.dir/build.make:87: cmTC_12042] Error 1
+make[1]: Leaving directory '/home/lty/Fairness/Themis-code/Themis-full/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_12042/fast] Error 2
+
+
+
+Determining if the function sendfile exists in the sendfile failed with the following output:
+Change Dir: /home/lty/Fairness/Themis-code/Themis-full/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_dcfab/fast && /usr/bin/make -f CMakeFiles/cmTC_dcfab.dir/build.make CMakeFiles/cmTC_dcfab.dir/build
+make[1]: Entering directory '/home/lty/Fairness/Themis-code/Themis-full/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_dcfab.dir/CheckFunctionExists.c.o
+/usr/bin/cc   -DCHECK_FUNCTION_EXISTS=sendfile   -std=gnu11 -o CMakeFiles/cmTC_dcfab.dir/CheckFunctionExists.c.o   -c /usr/share/cmake-3.16/Modules/CheckFunctionExists.c
+Linking C executable cmTC_dcfab
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_dcfab.dir/link.txt --verbose=1
+/usr/bin/cc  -DCHECK_FUNCTION_EXISTS=sendfile    CMakeFiles/cmTC_dcfab.dir/CheckFunctionExists.c.o  -o cmTC_dcfab  -lsendfile 
+/usr/bin/ld: cannot find -lsendfile
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_dcfab.dir/build.make:87: cmTC_dcfab] Error 1
+make[1]: Leaving directory '/home/lty/Fairness/Themis-code/Themis-full/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_dcfab/fast] Error 2
+
+
+
+Performing C SOURCE FILE Test CMAKE_HAVE_LIBC_PTHREAD failed with the following output:
+Change Dir: /home/lty/Fairness/Themis-code/Themis-full/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_0b35a/fast && /usr/bin/make -f CMakeFiles/cmTC_0b35a.dir/build.make CMakeFiles/cmTC_0b35a.dir/build
+make[1]: Entering directory '/home/lty/Fairness/Themis-code/Themis-full/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_0b35a.dir/src.c.o
+/usr/bin/cc   -DCMAKE_HAVE_LIBC_PTHREAD   -o CMakeFiles/cmTC_0b35a.dir/src.c.o   -c /home/lty/Fairness/Themis-code/Themis-full/CMakeFiles/CMakeTmp/src.c
+Linking C executable cmTC_0b35a
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_0b35a.dir/link.txt --verbose=1
+/usr/bin/cc  -DCMAKE_HAVE_LIBC_PTHREAD    CMakeFiles/cmTC_0b35a.dir/src.c.o  -o cmTC_0b35a 
+/usr/bin/ld: CMakeFiles/cmTC_0b35a.dir/src.c.o: in function `main':
+src.c:(.text+0x46): undefined reference to `pthread_create'
+/usr/bin/ld: src.c:(.text+0x52): undefined reference to `pthread_detach'
+/usr/bin/ld: src.c:(.text+0x63): undefined reference to `pthread_join'
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_0b35a.dir/build.make:87: cmTC_0b35a] Error 1
+make[1]: Leaving directory '/home/lty/Fairness/Themis-code/Themis-full/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_0b35a/fast] Error 2
+
+
+Source file was:
+#include <pthread.h>
+
+void* test_func(void* data)
+{
+  return data;
+}
+
+int main(void)
+{
+  pthread_t thread;
+  pthread_create(&thread, NULL, test_func, NULL);
+  pthread_detach(thread);
+  pthread_join(thread, NULL);
+  pthread_atfork(NULL, NULL, NULL);
+  pthread_exit(NULL);
+
+  return 0;
+}
+
+Determining if the function pthread_create exists in the pthreads failed with the following output:
+Change Dir: /home/lty/Fairness/Themis-code/Themis-full/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make cmTC_145b0/fast && /usr/bin/make -f CMakeFiles/cmTC_145b0.dir/build.make CMakeFiles/cmTC_145b0.dir/build
+make[1]: Entering directory '/home/lty/Fairness/Themis-code/Themis-full/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_145b0.dir/CheckFunctionExists.c.o
+/usr/bin/cc   -DCHECK_FUNCTION_EXISTS=pthread_create   -o CMakeFiles/cmTC_145b0.dir/CheckFunctionExists.c.o   -c /usr/share/cmake-3.16/Modules/CheckFunctionExists.c
+Linking C executable cmTC_145b0
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_145b0.dir/link.txt --verbose=1
+/usr/bin/cc  -DCHECK_FUNCTION_EXISTS=pthread_create    CMakeFiles/cmTC_145b0.dir/CheckFunctionExists.c.o  -o cmTC_145b0  -lpthreads 
+/usr/bin/ld: cannot find -lpthreads
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_145b0.dir/build.make:87: cmTC_145b0] Error 1
+make[1]: Leaving directory '/home/lty/Fairness/Themis-code/Themis-full/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_145b0/fast] Error 2
+
+
+

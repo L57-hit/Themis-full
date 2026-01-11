@@ -1,0 +1,1 @@
+cmd='/home/lty/Fairness/Themis-code/Themis-full/secp256k1/autogen.sh;COMMAND;/home/lty/Fairness/Themis-code/Themis-full/secp256k1/configure;--disable-shared;--with-pic;--with-bignum=no;--enable-module-recovery'

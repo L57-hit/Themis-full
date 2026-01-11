@@ -1,0 +1,5 @@
+0:44.192.32.153:10000;20000	hotstuff.gen-sec0.conf
+1:54.180.105.198:10000;20000	hotstuff.gen-sec1.conf
+2:99.79.55.15:10000;20000	hotstuff.gen-sec2.conf
+3:18.132.211.186:10000;20000	hotstuff.gen-sec3.conf
+4:35.162.215.28:10000;20000	hotstuff.gen-sec4.conf

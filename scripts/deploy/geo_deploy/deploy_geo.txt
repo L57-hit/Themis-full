@@ -1,0 +1,32 @@
+
+
+get the Access Key form aws ec2 and write down in the file /home/lty/.aws/credentials
+
+put the public_key into the regions on aws ec2
+./import_keys.sh
+
+edit the paras in the file of launch_instances.py to obtain the instances you want
+python3 launch_instances.py 
+
+get the public ip address of replicas and clients
+./get_pub_ip.sh
+
+
+put these ip address into replicas.txt and clients.txt
+test the ssh connection 
+./ssh_con_test.sh
+./update
+
+
+put the documents for the exp to the remote machines (replicas and clients)
+ensure the user name right in the file ./grou_vars/all.yml
+./run.sh setup
+
+
+
+
+
+
+
+
+
